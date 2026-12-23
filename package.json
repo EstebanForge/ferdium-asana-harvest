@@ -1,0 +1,22 @@
+{
+  "id": "asana-harvest",
+  "name": "Asana + Harvest",
+  "version": "0.1.0",
+  "description": "Asana recipe for Ferdium with Harvest time tracking button and modal",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check index.js && node --check webview.js && node --check lib/config.js && node --check lib/harvest-auth.js && node --check lib/harvest-api.js && node --check lib/asana-dom.js && node --check lib/modal.js"
+  },
+  "config": {
+    "serviceURL": "https://app.asana.com",
+    "hasNotificationSound": false,
+    "hasDirectMessages": true,
+    "hasIndirectMessages": false,
+    "permissions": {
+      "audio": true,
+      "notifications": true
+    }
+  }
+}
